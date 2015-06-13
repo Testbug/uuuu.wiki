@@ -1,0 +1,4 @@
+"><img src=1 onerror=prompt(0)>
+
+
+["><img src=1 onerror=prompt(0)>](http://google.com)
